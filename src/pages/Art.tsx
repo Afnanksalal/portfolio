@@ -6,6 +6,11 @@ import LyraFlower, { FlowerName } from "@/components/LyraFlower";
 export default function Art() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
+    const previous = document.title;
+    document.title = "Lilies from Lyra · Afnan K Salal";
+    return () => {
+      document.title = previous;
+    };
   }, []);
   return (
     <main className="art-page section-wrap">

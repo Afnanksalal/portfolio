@@ -137,6 +137,10 @@ export default function Index() {
             >
               my GitHub
             </a>
+            , and the longer notes end up on{" "}
+            <a className="artist-link" href="https://blogs.afnanksalal.com/">
+              my blog
+            </a>
             .
           </p>
         </aside>
@@ -189,8 +193,8 @@ export default function Index() {
           <div className="postcard-message">
             <p className="handwritten">the internet is nicer with friends.</p>
             <h2>Leave a little hello.</h2>
-            <a className="email-link" href="mailto:afnanksalal@gmail.com">
-              afnanksalal@gmail.com
+            <a className="email-link" href="mailto:hello@afnanksalal.com">
+              hello@afnanksalal.com
             </a>
           </div>
         </div>
@@ -201,8 +205,10 @@ export default function Index() {
           </p>
           <div>
             <Link to="/art">lilies by Lyra ♡</Link>
+            <a href="https://blogs.afnanksalal.com/">blog</a>
+            <a href="https://links.afnanksalal.com/">links</a>
             <a href="https://github.com/Afnanksalal">GitHub</a>
-            <a href="https://twitter.com/afnanksalal">Twitter</a>
+            <a href="https://x.com/afnanksalal">X</a>
             <a href="https://www.linkedin.com/in/afnanksalal/">LinkedIn</a>
             <a href="https://www.instagram.com/afnanksalal/">Instagram</a>
             <a href="#home">back to the lilies ↑</a>

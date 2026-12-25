@@ -2,7 +2,7 @@
 
 My personal website: things I’m building, a little about me, and a garden of lilies drawn by my best friend, Lyra.
 
-**[Visit the site](https://portfolio.afnan.codes)** · **[Meet the artist](https://portfolio.afnan.codes/art)**
+**[Visit the site](https://www.afnanksalal.com/)** · **[Meet the artist](https://www.afnanksalal.com/art)** · [Notes](https://blogs.afnanksalal.com/) · [Links](https://links.afnanksalal.com/) · [hello@afnanksalal.com](mailto:hello@afnanksalal.com)
 
 ![Afnan K Salal, handwritten by Lyra and framed with her lilies](public/art/lyra-welcome.png)
 
@@ -47,7 +47,9 @@ src/
   index.css         Visual styles and responsive layouts
 public/
   art/              Lyra’s original drawings
-  _redirects        Netlify fallback for client-side routes
+  og.jpg            Link-preview image
+  llms.txt          Plain-text summary for AI tools
+  robots.txt        Crawler rules and sitemap location
 docs/
   design.md         Visual and interaction decisions
   verification.md   Verification notes
@@ -66,13 +68,13 @@ The original image exports are preserved in `public/art/`. Please ask Lyra befor
 
 ## Deployment
 
-The production site is hosted on Netlify at [portfolio.afnan.codes](https://portfolio.afnan.codes). Pushes to `main` trigger deployment.
+The production site is hosted on Vercel at [afnanksalal.com](https://www.afnanksalal.com/). Pushes to `main` trigger deployment.
 
 - Build command: `npm run build`
 - Publish directory: `dist`
 - Node version: `22`, also recorded in `.nvmrc`
 
-Keep `public/_redirects` so opening or refreshing `/art` works. GitHub Actions runs linting and the production build for pull requests and pushes to `main`.
+`vercel.json` rewrites every route to `index.html` so opening or refreshing `/art` works. The meta tags, structured data, and crawler-readable copy live in `index.html`; keep them in sync with `src/pages/Index.tsx`. GitHub Actions runs linting and the production build for pull requests and pushes to `main`.
 
 ## Contributing
 

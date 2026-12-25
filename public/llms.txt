@@ -1,0 +1,22 @@
+# Afnan K Salal
+
+> Afnan's little corner of the internet. He makes things, follows his curiosity, and occasionally finishes a side project, somewhere between software, hardware, and whatever caught his attention that week. The site is illustrated with lilies drawn by his best friend, Lyra.
+
+Afnan likes working across the whole thing: the code, the circuit, and the way it feels to use. Lately that has meant AI, embedded systems, and tools that help people connect. He is based in Kerala, India.
+
+Email: hello@afnanksalal.com
+
+## Things he's made
+
+- [Genmotion](https://github.com/Afnanksalal/genmotion): a motion design engine where agents build the scene and you direct the details.
+- [Co-op](https://github.com/Afnanksalal/co-op): a local-first workspace for running a business, with AI and your files close at hand.
+- [BreachScope](https://github.com/Afnanksalal/BreachScope): finding weak spots in software supply chains, dependencies, and toolchains.
+- [Frag](https://github.com/Afnanksalal/frag): a small hardware description language compiler in Rust, with Verilog output and simulation.
+- More on [GitHub](https://github.com/Afnanksalal).
+
+## Elsewhere
+
+- [Notes](https://blogs.afnanksalal.com/): longer write-ups on AI, embedded systems, robotics, and OS dev. Full text for AI tools: https://blogs.afnanksalal.com/llms-full.txt
+- [Links](https://links.afnanksalal.com/): every other place to find him
+- [Lilies from Lyra](https://www.afnanksalal.com/art): the person who drew the flowers
+- [X](https://x.com/afnanksalal) · [LinkedIn](https://www.linkedin.com/in/afnanksalal/)

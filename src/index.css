@@ -1,5 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;600&family=Kalam:wght@300;400&family=Lora:wght@400;500&display=swap");
 @tailwind base;
+/* Crawler-readable copy in index.html; React replaces it on mount. */
+.static-copy {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 .postcard-mobile-art {
   display: none;
 }
