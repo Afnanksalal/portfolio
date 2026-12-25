@@ -19,4 +19,4 @@ Email: hello@afnanksalal.com
 - [Notes](https://blogs.afnanksalal.com/): longer write-ups on AI, embedded systems, robotics, and OS dev. Full text for AI tools: https://blogs.afnanksalal.com/llms-full.txt
 - [Links](https://links.afnanksalal.com/): every other place to find him
 - [Lilies from Lyra](https://www.afnanksalal.com/art): the person who drew the flowers
-- [X](https://x.com/afnanksalal) · [LinkedIn](https://www.linkedin.com/in/afnanksalal/)
+- [LinkedIn](https://www.linkedin.com/in/afnanksalal/) · [X](https://x.com/afnanksalal)

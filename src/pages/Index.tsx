@@ -208,9 +208,8 @@ export default function Index() {
             <a href="https://blogs.afnanksalal.com/">blog</a>
             <a href="https://links.afnanksalal.com/">links</a>
             <a href="https://github.com/Afnanksalal">GitHub</a>
-            <a href="https://x.com/afnanksalal">X</a>
             <a href="https://www.linkedin.com/in/afnanksalal/">LinkedIn</a>
-            <a href="https://www.instagram.com/afnanksalal/">Instagram</a>
+            <a href="https://x.com/afnanksalal">X</a>
             <a href="#home">back to the lilies ↑</a>
           </div>
         </div>
