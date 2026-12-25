@@ -137,7 +137,7 @@ export default function Index() {
             >
               my GitHub
             </a>
-            , and the longer notes end up on{" "}
+            , and the longer write-ups end up on{" "}
             <a className="artist-link" href="https://blogs.afnanksalal.com/">
               my blog
             </a>
