@@ -11,7 +11,7 @@ My personal website: things I’m building, a little about me, and a garden of l
 - Lilies reveal their color on hover or touch.
 - A signed illustration slides away to welcome visitors.
 - A floating glass navigation bar refracts the artwork behind it, with a frosted fallback for other browsers.
-- The homepage features Genmotion, Co-op, BreachScope, and Frag.
+- The homepage features MTMK, Co-op, BreachScope, and Frag.
 - Lyra’s gallery introduces **Morana, Isolde, Violet, and Inara**.
 
 Built with React, TypeScript, Vite, and Framer Motion. The color reveal uses Canvas 2D; the rest is CSS. Tailwind provides the base CSS reset. There is no backend, account system, or API key setup.

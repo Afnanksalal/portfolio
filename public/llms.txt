@@ -8,7 +8,7 @@ Email: hello@afnanksalal.com
 
 ## Things he's made
 
-- [Genmotion](https://github.com/Afnanksalal/genmotion): a motion design engine where agents build the scene and you direct the details.
+- [MTMK](https://github.com/Afnanksalal/MTMK): testing how wearable and ECG models hold up when signals drop out, and when they should defer.
 - [Co-op](https://github.com/Afnanksalal/co-op): a local-first workspace for running a business, with AI and your files close at hand.
 - [BreachScope](https://github.com/Afnanksalal/BreachScope): finding weak spots in software supply chains, dependencies, and toolchains.
 - [Frag](https://github.com/Afnanksalal/frag): a small hardware description language compiler in Rust, with Verilog output and simulation.

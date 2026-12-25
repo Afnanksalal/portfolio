@@ -5,10 +5,10 @@ import { Link } from "react-router-dom";
 import { useEffect } from "react";
 const projects = [
   [
-    "Genmotion",
-    "A motion design engine where agents build the scene and you direct the details.",
-    "native motion & creative tools",
-    "genmotion",
+    "MTMK",
+    "Testing how wearable and ECG models hold up when signals drop out, and when they should defer.",
+    "health signals & knowing when to defer",
+    "MTMK",
   ],
   [
     "Co-op",
