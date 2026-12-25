@@ -77,7 +77,7 @@ export default function GlassNav() {
       </svg>
       <header className="site-header" ref={header}>
         <a className="signature" href="#home" aria-label="Afnan, home">
-          afnan<span aria-hidden="true">✳</span>
+          afnan
         </a>
         <nav aria-label="Main navigation">
           <a href="#about" aria-label="a little about me">

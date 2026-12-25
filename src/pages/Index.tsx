@@ -196,7 +196,7 @@ export default function Index() {
         </div>
         <div className="footer-bottom">
           <p>
-            Afnan K Salal <span aria-hidden="true">✳</span> thanks for stopping
+            Afnan K Salal <span aria-hidden="true">·</span> thanks for stopping
             by.
           </p>
           <div>

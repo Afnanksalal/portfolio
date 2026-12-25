@@ -190,10 +190,6 @@ h3 {
   align-items: center;
   gap: 8px;
 }
-.signature span {
-  font-size: 26px;
-  color: var(--plum);
-}
 nav {
   display: flex;
   gap: 32px;
